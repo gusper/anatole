@@ -29,11 +29,11 @@
   "devDependencies": {
     "@commitlint/cli": "^16.3.0",
     "@commitlint/config-conventional": "^16.2.4",
-    "@release-it/conventional-changelog": "^5.1.1",
+    "@release-it/conventional-changelog": "^10.0.6",
     "husky": "^7.0.4",
     "prettier": "~2.2.1",
     "prettier-plugin-go-template": "^0.0.13",
-    "release-it": "^15.5.0",
+    "release-it": "^19.2.4",
     "shx": "^0.3.4"
   }
 }
